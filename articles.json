@@ -1,12 +1,474 @@
 {
- "updated": "2026-12-04T05:55:16.101Z",
+ "updated": "2026-12-05T14:18:41.100Z",
  "items": [
+  {
+   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+   "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796473719000
+  },
+  {
+   "title": "Community cafe tackles food poverty and isolation",
+   "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1796473206000
+  },
+  {
+   "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796472435000
+  },
+  {
+   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796471171000
+  },
+  {
+   "title": "Wildlife charity launches winter bird appeal",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1796469239000
+  },
+  {
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "published": 1796468380000
+  },
+  {
+   "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+   "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1796465373000
+  },
+  {
+   "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796465048000
+  },
+  {
+   "title": "Anthropic investor warns of 'human extinction' threat from AI",
+   "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "published": 1796462094000
+  },
+  {
+   "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+   "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796460880000
+  },
+  {
+   "title": "Meet the face behind a viral AI chatbot",
+   "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "published": 1796456913000
+  },
+  {
+   "title": "Thousands of toys on offer from £1 at charity sale",
+   "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1796454993000
+  },
+  {
+   "title": "Volunteers plant hundreds of wildflowers for bees",
+   "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1796454835000
+  },
+  {
+   "title": "Meet the face behind a viral AI chatbot",
+   "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796453785000
+  },
+  {
+   "title": "Highway tunnel fire in China kills 26, state media reports",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796450738000
+  },
+  {
+   "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+   "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796450571000
+  },
+  {
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796442488000
+  },
+  {
+   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+   "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796442246000
+  },
+  {
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796438055000
+  },
+  {
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "published": 1796436506000
+  },
+  {
+   "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+   "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796434941000
+  },
+  {
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796434348000
+  },
+  {
+   "title": "Second US judge blocks Trump's plan to build giant arch",
+   "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796434325000
+  },
+  {
+   "title": "Tech Now",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "published": 1796432400000
+  },
+  {
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1796430762000
+  },
+  {
+   "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+   "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796429493000
+  },
+  {
+   "title": "Why are Cubans scavenging for goods on a beach?",
+   "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796425213000
+  },
+  {
+   "title": "Trump posthumously pardons jazz legend Billie Holiday",
+   "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796421357000
+  },
+  {
+   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "published": 1796418882000
+  },
+  {
+   "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+   "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796417686000
+  },
+  {
+   "title": "Chancellor confirms £1.2bn miners' pension cash move",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1796417489000
+  },
+  {
+   "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+   "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796414592000
+  },
+  {
+   "title": "State pension and child maintenance sites back online after cyber-attack",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1796412558000
+  },
+  {
+   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+   "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796410939000
+  },
+  {
+   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796409287000
+  },
+  {
+   "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "published": 1796408760000
+  },
+  {
+   "title": "Five killed in explosion at Russian nuclear centre, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796408392000
+  },
+  {
+   "title": "Race to find new home for town centre post office",
+   "url": "https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1796407485000
+  },
+  {
+   "title": "Into which trinitarian heresy hath ye fallen?",
+   "url": "https://blesswrong.com/",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1796406534000
+  },
+  {
+   "title": "Reform deputy calls for transparency after zoo award",
+   "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1796405843000
+  },
+  {
+   "title": "Chris Hemsworth charged at by man at Avengers event",
+   "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796404678000
+  },
+  {
+   "title": "How deadly riots in Indonesia's Papua region unfolded",
+   "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796400032000
+  },
+  {
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1796400011000
+  },
+  {
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "url": "https://cleanyour.tv/",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1796399069000
+  },
+  {
+   "title": "How much do you spend on a Secret Santa present?",
+   "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1796398284000
+  },
+  {
+   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1796396382000
+  },
+  {
+   "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+   "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1796395971000
+  },
+  {
+   "title": "Richest 0.01% of Americans now hold more than in 1929",
+   "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1796395043000
+  },
+  {
+   "title": "What we know about deadly accident at Russian nuclear centre",
+   "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1796393965000
+  },
+  {
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1796391338000
+  },
+  {
+   "title": "Wall Street to launch all-night share trading",
+   "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1796390760000
+  },
+  {
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "published": 1796388068000
+  },
+  {
+   "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1796387872000
+  },
+  {
+   "title": "Designer Sir Paul Smith pledges estate to foundation",
+   "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1796387864000
+  },
+  {
+   "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+   "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1796386641000
+  },
+  {
+   "title": "Dolphin sightings off west coast of Scotland reach record levels",
+   "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1796385379000
+  },
+  {
+   "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+   "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1796384666000
+  },
+  {
+   "title": "'I can't go home', Nepal flood survivor recalls",
+   "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1796384269000
+  },
+  {
+   "title": "Dolphin sightings hit record levels off west coast of Scotland",
+   "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1796384183000
+  },
+  {
+   "title": "Game companies told to do more to protect children from loot boxes",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "published": 1796380289000
+  },
   {
    "title": "Bitcoin hits two-year low over AI encryption fears",
    "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "topic": "Tech",
-   "published": 1796363105000
+   "published": 1796378972000
+  },
+  {
+   "title": "National Trust buys block of land on Jurassic Coast",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1796378328000
+  },
+  {
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1796369084000
+  },
+  {
+   "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+   "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1796365708000
+  },
+  {
+   "title": "Who are the winners and losers from the Scottish Budget?",
+   "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1796365560000
+  },
+  {
+   "title": "The survivor who still can't go home 100 days after Nepal flood",
+   "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1796364066000
+  },
+  {
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1796361416000
   },
   {
    "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
@@ -37,17 +499,24 @@
    "published": 1796355576000
   },
   {
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1796350332000
+  },
+  {
    "title": "Number of billionaires hits record high, banking giant says",
    "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "topic": "World",
+   "topic": "Business",
    "published": 1796349116000
   },
   {
    "title": "Carney abandons 2030 climate target as his major projects bill advances",
    "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "topic": "World",
+   "topic": "Science",
    "published": 1796348478000
   },
   {
@@ -65,6 +534,13 @@
    "published": 1796345760000
   },
   {
+   "title": "I quit big tech to build with AI",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1796345748000
+  },
+  {
    "title": "New York City to ban fast e-bikes after fatal crashes",
    "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -79,7 +555,7 @@
    "published": 1796343294000
   },
   {
-   "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+   "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
    "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "topic": "Business",
@@ -100,13 +576,6 @@
    "published": 1796339732000
   },
   {
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "published": 1796338951000
-  },
-  {
    "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
    "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -121,20 +590,6 @@
    "published": 1796338663000
   },
   {
-   "title": "The biggest revelations of Jensen Huang's week in Washington",
-   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "published": 1796338287000
-  },
-  {
-   "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
-   "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1796337691000
-  },
-  {
    "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
    "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -147,6 +602,13 @@
    "source": "BBC",
    "topic": "Business",
    "published": 1796333358000
+  },
+  {
+   "title": "BBC Inside Science",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1796331600000
   },
   {
    "title": "BBC Inside Science",
@@ -280,6 +742,13 @@
    "source": "Hacker News",
    "topic": "Tech",
    "published": 1796314977000
+  },
+  {
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1796313154000
   },
   {
    "title": "The project mapping out NI's coastlines for future generations",
@@ -418,7 +887,7 @@
    "title": "Record-breaking El Niño pushes global temperatures to new heights",
    "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "topic": "World",
+   "topic": "Science",
    "published": 1796291352000
   },
   {
@@ -474,7 +943,7 @@
    "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
    "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "topic": "Tech",
+   "topic": "Business",
    "published": 1796259158000
   },
   {
@@ -488,7 +957,7 @@
    "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
    "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "topic": "Tech",
+   "topic": "Business",
    "published": 1796257867000
   },
   {
@@ -502,7 +971,7 @@
    "title": "'It used to be against my morals': The young defence entrepreneurs",
    "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "topic": "Tech",
+   "topic": "Business",
    "published": 1796256485000
   },
   {
@@ -1631,475 +2100,6 @@
    "source": "Hacker News",
    "topic": "Tech",
    "published": 1795993347000
-  },
-  {
-   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795982042000
-  },
-  {
-   "title": "Why I can't sell you a €1 email inbox",
-   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795977302000
-  },
-  {
-   "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-   "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795973788000
-  },
-  {
-   "title": "If you want failover to work well, use it often",
-   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795971774000
-  },
-  {
-   "title": "Why solo dining is a rising self-care trend",
-   "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1795963072000
-  },
-  {
-   "title": "Google account banned due to Gemini usage?",
-   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795960867000
-  },
-  {
-   "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
-   "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795956716000
-  },
-  {
-   "title": "Blue Planet III shows thriving bluefin tuna",
-   "url": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1795955483000
-  },
-  {
-   "title": "The stone that helped Darwin study earthworms",
-   "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1795951879000
-  },
-  {
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795949191000
-  },
-  {
-   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-   "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1795942460000
-  },
-  {
-   "title": "Why Spain's election is so important",
-   "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795941707000
-  },
-  {
-   "title": "Spaniards vote in general election with PM Sanchez in tight race",
-   "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795939468000
-  },
-  {
-   "title": "Independent shops pin hopes on Christmas events",
-   "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1795937809000
-  },
-  {
-   "title": "How to cut the cost of Christmas, from dinners to days out",
-   "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1795936086000
-  },
-  {
-   "title": "What do people think of Translink's off-peak discount ending?",
-   "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1795935021000
-  },
-  {
-   "title": "Google halts 'illegal construction' of Belgian AI data centre",
-   "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795919285000
-  },
-  {
-   "title": "Attention Kmart shoppers – music played over the store PA",
-   "url": "https://www.attentionshoppers.net/",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795919063000
-  },
-  {
-   "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-   "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795918651000
-  },
-  {
-   "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
-   "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795913881000
-  },
-  {
-   "title": "Watch: Flight aborts landing at LAX due to earthquake",
-   "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795911337000
-  },
-  {
-   "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
-   "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795910471000
-  },
-  {
-   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-   "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795907695000
-  },
-  {
-   "title": "The importance of understanding what is going on",
-   "url": "https://blog.jsbarretto.com/post/understanding",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795902096000
-  },
-  {
-   "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1795901062000
-  },
-  {
-   "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795899471000
-  },
-  {
-   "title": "Show HN: I made a tiny live replica of SFO",
-   "url": "https://tinysfo.com/",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795897177000
-  },
-  {
-   "title": "Gmail \"Send as\" ends January 2027",
-   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795896457000
-  },
-  {
-   "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-   "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1795895656000
-  },
-  {
-   "title": "Argentina's bid to stop Falklands oil drilling rejected",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795888865000
-  },
-  {
-   "title": "Moratorium",
-   "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795888382000
-  },
-  {
-   "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
-   "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1795887049000
-  },
-  {
-   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795884800000
-  },
-  {
-   "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-   "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795882738000
-  },
-  {
-   "title": "Pensions and benefits services still down after 'cyber incident'",
-   "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "published": 1795881669000
-  },
-  {
-   "title": "Silently degrading the model's capabilities is sabotage",
-   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795881354000
-  },
-  {
-   "title": "Being scammed is 'such a challenge to overcome'",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1795878300000
-  },
-  {
-   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795875001000
-  },
-  {
-   "title": "Christmas market 'absolutely vital' for businesses",
-   "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1795867749000
-  },
-  {
-   "title": "Poundland closure 'big loss' for former mining town",
-   "url": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1795867628000
-  },
-  {
-   "title": "Audible removes download option for purchased audiobooks",
-   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795866687000
-  },
-  {
-   "title": "Farewell",
-   "url": "https://github.com/p-e-w/heretic/issues/601",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795866146000
-  },
-  {
-   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "published": 1795865734000
-  },
-  {
-   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795862260000
-  },
-  {
-   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795862098000
-  },
-  {
-   "title": "First hippo born at safari park in more than 40 years",
-   "url": "https://www.bbc.co.uk/news/videos/cm0qjlv9lelzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1795852650000
-  },
-  {
-   "title": "Tribute to farmer who 'saved rare cattle breed'",
-   "url": "https://www.bbc.co.uk/news/articles/cv0l36eeky32o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1795851891000
-  },
-  {
-   "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-   "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795851074000
-  },
-  {
-   "title": "Viaduct gardens vision on show as group gets access",
-   "url": "https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1795850542000
-  },
-  {
-   "title": "Butcher blames costs for closure after 127 years",
-   "url": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1795850327000
-  },
-  {
-   "title": "Eight killed in Peruvian military helicopter crash",
-   "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795839556000
-  },
-  {
-   "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795839225000
-  },
-  {
-   "title": "Moratorium",
-   "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795837761000
-  },
-  {
-   "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-   "url": "https://unkernel.dev/",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795835960000
-  },
-  {
-   "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-   "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1795830933000
-  },
-  {
-   "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-   "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "published": 1795829450000
-  },
-  {
-   "title": "Nigeria's acting legend who was loved across Africa and beyond",
-   "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795828835000
-  },
-  {
-   "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
-   "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1795828348000
-  },
-  {
-   "title": "Tech Now",
-   "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "published": 1795827600000
-  },
-  {
-   "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-   "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795827415000
-  },
-  {
-   "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-   "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795827011000
-  },
-  {
-   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795820789000
-  },
-  {
-   "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-   "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795820555000
-  },
-  {
-   "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-   "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795816553000
-  },
-  {
-   "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-   "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1795811685000
-  },
-  {
-   "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-   "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1795809991000
-  },
-  {
-   "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-   "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1795808545000
   }
  ]
 }
