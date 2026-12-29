@@ -1,12 +1,215 @@
 {
- "updated": "2026-12-28T14:11:23.354Z",
+ "updated": "2026-12-29T13:28:55.010Z",
  "items": [
+  {
+   "title": "Discount retailer Poundstretcher on brink of administration",
+   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1798550462000
+  },
+  {
+   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1798543355000
+  },
+  {
+   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+   "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1798543192000
+  },
+  {
+   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1798535584000
+  },
+  {
+   "title": "Wildlife shelter to honour farmer",
+   "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1798531912000
+  },
+  {
+   "title": "Man who sofa surfed for two years calls for housing action",
+   "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1798528217000
+  },
+  {
+   "title": "'Fireball' meteor shower to end the year and start 2027",
+   "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1798527999000
+  },
+  {
+   "title": "Cushendun teenager joins project to save hometown coastline",
+   "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1798527514000
+  },
+  {
+   "title": "Cost of living increases debt concerns",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Business",
+   "published": 1798525724000
+  },
   {
    "title": "Why has the US struck Cuba and what do we know so far?",
    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "topic": "World",
-   "published": 1798466417000
+   "published": 1798521533000
+  },
+  {
+   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1798512568000
+  },
+  {
+   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+   "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "published": 1798508699000
+  },
+  {
+   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1798508470000
+  },
+  {
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798507133000
+  },
+  {
+   "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+   "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1798506107000
+  },
+  {
+   "title": "How Canada is turning its cultural hits into a soft power play",
+   "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1798502920000
+  },
+  {
+   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1798502550000
+  },
+  {
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798490216000
+  },
+  {
+   "title": "Time to DeClaude",
+   "url": "https://de-claude.net/",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798490167000
+  },
+  {
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798488985000
+  },
+  {
+   "title": "Putin admits Russian cruise missile entered Finnish airspace",
+   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1798488197000
+  },
+  {
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798487519000
+  },
+  {
+   "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+   "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1798484414000
+  },
+  {
+   "title": "Major breach of Ansible's official registry",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798477254000
+  },
+  {
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798476769000
+  },
+  {
+   "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+   "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1798469235000
+  },
+  {
+   "title": "Why has the US launched an attack on Cuba?",
+   "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "World",
+   "published": 1798467547000
+  },
+  {
+   "title": "'Fireball' meteor shower to end the year and start 2027",
+   "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "published": 1798467374000
+  },
+  {
+   "title": "OpenSSH 10.7",
+   "url": "https://www.openssh.org/releasenotes.html",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798465303000
+  },
+  {
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798461377000
   },
   {
    "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
@@ -37,7 +240,7 @@
    "published": 1798449952000
   },
   {
-   "title": "U.S. Has Launched Military Strike on Cuba",
+   "title": "U.S. has launched military strike on Cuba",
    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "source": "Hacker News",
    "topic": "Tech",
@@ -47,11 +250,18 @@
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "topic": "World",
+   "topic": "Business",
    "published": 1798446563000
   },
   {
-   "title": "Japan executes man who stabbed 19 people in a care home",
+   "title": "US launches airstrikes on Cuba",
+   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798443571000
+  },
+  {
+   "title": "Japan executes man who stabbed 19 people to death in a care home",
    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "topic": "World",
@@ -107,6 +317,13 @@
    "published": 1798417231000
   },
   {
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798412755000
+  },
+  {
    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -145,7 +362,7 @@
    "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
    "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "topic": "World",
+   "topic": "Science",
    "published": 1798398434000
   },
   {
@@ -205,6 +422,13 @@
    "published": 1798369856000
   },
   {
+   "title": "Asahi Linux Progress Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798366434000
+  },
+  {
    "title": "The sky's the limit - what can you do with a school that cost £1?",
    "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -217,6 +441,13 @@
    "source": "BBC",
    "topic": "World",
    "published": 1798363083000
+  },
+  {
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798362999000
   },
   {
    "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
@@ -730,6 +961,13 @@
    "published": 1798127069000
   },
   {
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798126971000
+  },
+  {
    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
    "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -1108,6 +1346,13 @@
    "published": 1798013026000
   },
   {
+   "title": "Moonshot Kimi 3.2 Flash",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1798007254000
+  },
+  {
    "title": "Cost of living squeeze hitting foodbank donations",
    "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -1311,340 +1556,18 @@
    "published": 1797950308000
   },
   {
+   "title": "Endometriosis: A cancer-like phenomenon",
+   "url": "https://www.intechopen.com/chapters/1241764",
+   "source": "Hacker News",
+   "topic": "Tech",
+   "published": 1797948505000
+  },
+  {
    "title": "Linux on Apple Silicon M1-M6",
    "url": "https://aurorasilicon.org/",
    "source": "Hacker News",
    "topic": "Tech",
    "published": 1797946706000
-  },
-  {
-   "title": "Iran blames US for deadly drone strike in Iraq",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797943633000
-  },
-  {
-   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1797942325000
-  },
-  {
-   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "published": 1797940602000
-  },
-  {
-   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797939609000
-  },
-  {
-   "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-   "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1797937476000
-  },
-  {
-   "title": "How to watch the Ursid meteor shower",
-   "url": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1797936459000
-  },
-  {
-   "title": "UK government borrows less than expected in November",
-   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1797935569000
-  },
-  {
-   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1797934327000
-  },
-  {
-   "title": "Singapore jails man who punched passenger for reclining seat on flight",
-   "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797930703000
-  },
-  {
-   "title": "SpaceX successfully catches booster after Starship rocket launch",
-   "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1797929619000
-  },
-  {
-   "title": "India bans foreigners from joining anti-government protests",
-   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797925568000
-  },
-  {
-   "title": "Inside the fight to stop Ebola spreading in DR Congo",
-   "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797924932000
-  },
-  {
-   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-   "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1797924497000
-  },
-  {
-   "title": "Families to miss out on free Christmas holiday clubs",
-   "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1797920187000
-  },
-  {
-   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797919514000
-  },
-  {
-   "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
-   "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1797919456000
-  },
-  {
-   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797919217000
-  },
-  {
-   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1797910259000
-  },
-  {
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "published": 1797908157000
-  },
-  {
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797905896000
-  },
-  {
-   "title": "Kimi K3.2 Flash",
-   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797905443000
-  },
-  {
-   "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-   "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1797901422000
-  },
-  {
-   "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-   "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797899643000
-  },
-  {
-   "title": "We are entering the software singularity",
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797898964000
-  },
-  {
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797898179000
-  },
-  {
-   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-   "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Business",
-   "published": 1797897673000
-  },
-  {
-   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-   "url": "https://twitter.com/littmath/status/2135122318204526837",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797897540000
-  },
-  {
-   "title": "“I can't give you that tokenizer”",
-   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797896060000
-  },
-  {
-   "title": "Why Canada is asking citizens to keep cash on hand",
-   "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797894167000
-  },
-  {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "published": 1797893217000
-  },
-  {
-   "title": "SpaceX successfully catches booster after Starship rocket launch",
-   "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797891211000
-  },
-  {
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "published": 1797885983000
-  },
-  {
-   "title": "Don't cancel your subscriptions, open-source your traces",
-   "url": "https://www.jonat.li/writing/share-your-traces",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797885925000
-  },
-  {
-   "title": "Upload your agent logs to accelerate open-source LLM research",
-   "url": "https://commontraces.org/",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797882757000
-  },
-  {
-   "title": "Opus 5.6 and Sonnet 5.6",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797881762000
-  },
-  {
-   "title": "Two polar bears killed in Iceland after rare sighting in country",
-   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797879517000
-  },
-  {
-   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797878149000
-  },
-  {
-   "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-   "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797876274000
-  },
-  {
-   "title": "Winter storm threatens holiday travel in US",
-   "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1797876206000
-  },
-  {
-   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-   "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797875967000
-  },
-  {
-   "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-   "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797874699000
-  },
-  {
-   "title": "Pi Roam",
-   "url": "https://pi.dev/roam",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797872756000
-  },
-  {
-   "title": "Greenland's PM says plan made in case he was seized by US",
-   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "World",
-   "published": 1797871655000
-  },
-  {
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "published": 1797868481000
-  },
-  {
-   "title": "How to spot the peak of the Ursid meteor shower this week",
-   "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "published": 1797865251000
-  },
-  {
-   "title": "Getting Started with Open Models",
-   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797865191000
-  },
-  {
-   "title": "I hope Anthropic don’t bring an end to our luck",
-   "url": "https://simmsreeve.com/blog/lucky/",
-   "source": "Hacker News",
-   "topic": "Tech",
-   "published": 1797864465000
   }
  ]
 }
